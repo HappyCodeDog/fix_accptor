@@ -1,0 +1,28 @@
+{
+  "TradeReportID": "TR20240101001",
+  "TradeReportTransType": "0",
+  "TradeReportType": "0",
+  "Symbol": "AAPL",
+  "SecurityID": "037833100",
+  "SecurityIDSource": "4",
+  "LastQty": 100.0,
+  "LastPx": 150.25,
+  "TransactTime": "20240101-10:30:00.000",
+  "Side": "1",
+  "OrderQty": 100.0,
+  "Currency": "USD",
+  "NoPartyIDs": 2,
+  "PartyIDs": [
+    {
+      "PartyID": "BUYER001",
+      "PartyIDSource": "D",
+      "PartyRole": 1
+    },
+    {
+      "PartyID": "SELLER001",
+      "PartyIDSource": "D",
+      "PartyRole": 2
+    }
+  ]
+}
+
